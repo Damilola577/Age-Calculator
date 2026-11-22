@@ -1,0 +1,155 @@
+body {
+
+    font-family: Arial, sans-serif;
+
+    background-color: #f4f4f4;
+
+    text-align: center;
+
+    margin: 0;
+
+    padding: 0;
+
+}
+
+h1 {
+
+    background-color: #00008B;
+
+    color: #FFFFFF;
+
+    padding: 30px;
+
+    margin: 0;
+
+}
+
+h2 {
+
+    color: darkblue;
+
+    margin-top: 30px;
+
+}
+
+p {
+
+    color: #333;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+}
+
+ul {
+
+    list-style-position: inside;
+
+    padding: 0;
+
+}
+
+li {
+
+    color: #333;
+
+    margin: 10px;
+
+}
+nav {
+
+    background-color: darkblue;
+
+    padding: 15px;
+
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    margin: 15px;
+
+    font-size: 16px;
+
+}
+
+nav a:hover {
+
+    color: yellow;
+
+}
+.calculator {
+
+    background-color: white;
+
+    width: 300px;
+
+    margin: 30px auto;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 0 10px gray;
+
+}
+
+.calculator h3 {
+
+    color: darkblue;
+
+}
+
+.calculator input {
+
+    padding: 10px;
+
+    margin: 15px 0;
+
+    width: 90%;
+
+}
+
+.calculator button {
+
+    background-color: darkblue;
+
+    color: white;
+
+    padding: 12px 20px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+}
+
+.calculator button:hover {
+
+    background-color: blue;
+
+}
+
+#result {
+
+    font-weight: bold;
+
+    color: darkblue;
+
+}footer {
+
+    background-color: darkblue;
+
+    color: white;
+
+    padding: 15px;
+
+    margin-top: 30px;
+
+}
